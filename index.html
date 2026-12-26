@@ -332,7 +332,7 @@ input[type=range]::-moz-range-thumb{background:#F5F6F8;border-color:#0E1524;box-
       </div>
       <div class="benefit">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L18.5 7"/><path d="M14.5 7h4v4"/></svg></div>
-        <div><h3>Projeção em números</h3><p>Patrimônio, renda mensal e rentabilidade estimados ano a ano, com premissas abertas.</p></div>
+        <div><h3>Projeção em números</h3><p>Patrimônio, renda mensal e rentabilidade estimados ano a ano.</p></div>
       </div>
       <div class="benefit">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8 8 0 0 1-8.5 8 9 9 0 0 1-3.6-.8L3.5 20l1.4-4.2a7.6 7.6 0 0 1-1.4-4.3 8 8 0 0 1 8.5-8 8 8 0 0 1 8.5 8z"/></svg></div>
@@ -1087,7 +1087,7 @@ function renderResult(){
     '<div class="res-hero">' + hero + '</div>' +
 
     '<section class="block"><h3>Sua estratégia em números</h3>' +
-    '<p class="sub">Do aporte inicial ao resultado, com as premissas abertas no fim da página.</p>' +
+    '<p class="sub">Do aporte inicial ao resultado, passo a passo.</p>' +
     '<div class="rows">' + rows + '</div></section>' +
 
     '<section class="block"><h3>O que você coloca × o que você constrói</h3>' +
@@ -1135,13 +1135,6 @@ function renderResult(){
       '<h4>Premissas e avisos</h4>' +
       '<p>Simulação ilustrativa, sem oferta ou promessa de rentabilidade. A contemplação por sorteio não tem data garantida: ' +
       'a assembleia exibida é uma projeção sorteada para fins de cálculo, e a venda da carta contemplada depende das condições de mercado no momento da negociação.</p>' +
-      '<p>Premissas utilizadas: plano com meia parcela até a contemplação; taxa de administração de 23,5% sobre o crédito ' +
-      '(parcela integral = crédito × 1,235 ÷ 220; meia parcela = metade desse valor); correção da carta e das parcelas de 3% ao ano; valorização do imóvel de 6% ao ano a partir da compra; ' +
-      'aluguel estimado em 1% do valor do imóvel ao mês; ágio de venda da carta estimado em 35% do crédito corrigido; ' +
-      'renda fixa de referência a 10% ao ano. Prazo: 220 meses para todos os valores de crédito. ' +
-      (r.strategy === "propria" ? 'Na aquisição de imóvel próprio, o total pago não inclui a metade das parcelas que deixou de ser paga até a contemplação, ' +
-        'e a economia com aluguel não entra na conta. ' : '') +
-      'Custos como ITBI, escritura, seguros, vacância e impostos não estão incluídos.</p>' +
       '<p>Consórcio é um produto regulado pelo Banco Central do Brasil. Antes de contratar, leia o contrato de adesão da administradora ' +
       'e avalie se a estratégia combina com o seu perfil e horizonte.</p>' +
       '<p>© ' + now.getFullYear() + ' João Raphael Pitta · Alavancagem patrimonial</p>' +
