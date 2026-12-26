@@ -306,6 +306,20 @@ input[type=range]::-moz-range-thumb{background:#F5F6F8;border-color:#0E1524;box-
 .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
 .narr-line .huge{font-size:clamp(36px,12vw,64px);white-space:nowrap}.res-hero .giant{font-size:clamp(36px,12vw,68px);white-space:nowrap}
 @media (max-width:420px){.metric{padding:16px 6px}.metric .v{font-size:min(18.5px,4.9vw)}.metric .k{font-size:12.5px}.mini .v{font-size:min(21px,5.5vw)}.head-brand{font-size:13.5px}}
+/* contato direto, sem simulação */
+#screen-intro .brand{margin:0 0 24px}
+#screen-intro .brand .mark{width:46px;height:46px;margin-bottom:2px}
+#screen-intro .lede{margin:14px auto 22px}
+.intro-cta{margin-top:0}
+.micro{margin-top:12px}
+.benefits{margin-top:34px}
+.ou{display:flex;align-items:center;gap:14px;margin:12px 0;color:var(--muted);font-size:14px}
+.ou::before,.ou::after{content:"";flex:1;height:1px;background:var(--border)}
+.cta-direto{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:14px;
+  border:1px solid rgba(201,208,220,.42);background:var(--gold-soft);color:var(--text);font-size:17px;font-weight:500;text-decoration:none;transition:background .15s ease,border-color .15s ease}
+.cta-direto:hover{background:rgba(201,208,220,.18);border-color:#C9D0DC}
+.cta-direto:focus-visible{outline:2px solid #F5F6F8;outline-offset:2px}
+.cta-direto svg{width:20px;height:20px}
 </style>
 </head>
 <body>
@@ -322,8 +336,17 @@ input[type=range]::-moz-range-thumb{background:#F5F6F8;border-color:#0E1524;box-
       <div class="tag">Alavancagem patrimonial</div>
     </div>
 
-    <h1>Construa patrimônio com consórcio, <span class="dim">sem depender de financiamento caro?</span></h1>
+    <h1>Construa patrimônio com consórcio</h1>
     <p class="lede">Responda 5 perguntas rápidas e veja uma projeção personalizada de quanto o seu aporte mensal pode virar ao longo do plano.</p>
+
+    <button class="cta intro-cta" id="btn-start" type="button">Iniciar simulação
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 5.5L19.5 12 13 18.5"/></svg>
+    </button>
+    <p class="micro">Leva menos de 1 minuto · gratuito · sem compromisso</p>
+    <div class="ou"><span>ou</span></div>
+    <a class="cta-direto" id="btn-direto" target="_blank" rel="noopener" href="https://wa.me/5571991700286?text=Ol%C3%A1%2C%20Jo%C3%A3o%20Raphael!%20Vim%20pelo%20seu%20site%20e%20quero%20falar%20com%20voc%C3%AA%20sobre%20cons%C3%B3rcio.">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8 8 0 0 1-8.5 8 9 9 0 0 1-3.6-.8L3.5 20l1.4-4.2a7.6 7.6 0 0 1-1.4-4.3 8 8 0 0 1 8.5-8 8 8 0 0 1 8.5 8z"/></svg>
+      Falar direto no WhatsApp</a>
 
     <div class="benefits">
       <div class="benefit">
@@ -339,11 +362,6 @@ input[type=range]::-moz-range-thumb{background:#F5F6F8;border-color:#0E1524;box-
         <div><h3>Atendimento direto</h3><p>No fim, você deixa seu contato para tirar o plano do papel.</p></div>
       </div>
     </div>
-
-    <button class="cta intro-cta" id="btn-start" type="button">Iniciar simulação
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 5.5L19.5 12 13 18.5"/></svg>
-    </button>
-    <p class="micro">Leva menos de 1 minuto · gratuito · sem compromisso</p>
   </section>
 
   <!-- ================= QUIZ ================= -->
